@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+   <head>
+      <meta charset = "UTF-8">
+      <title>College Form P05</title>
+      <style></style>
+   </head>
+   <body>
+      <header>
+      </header>
+      <main>
+         <h1>Forms</h1>
+         <hr>
+         <h2> Activity 1: Implicit association </h2>
+         <fieldset>
+            <form>
+               <p><label> First Name: <input type= "text" name = "firstName" size ="23"></label></p>
+               <p><label> Second Name: <input type = "text" name = "secondName" size ="20"></label></p>
+               <p><label> <input type = "submit" value ="Submit Query"></label>
+                  <label><input type = "reset" name="reset" id = "reset1"></label>
+               </p>
+            </form>
+         </fieldset>
+         <h2> Activity 2: Explicit association </h2>
+         <fieldset>
+            <form>
+               <p><label for="firstName"> First Name: <input type= "text" name = "firstName" id ="firstName" size ="23"></label></p>
+               <p><label for ="secondName"> Second Name: <input type = "text" name = "secondName" id = "secondName" size ="20"></label></p>
+               <p><label> <input type = "submit" value ="Submit Query"></label>
+                  <label><input type = "reset" name="reset" id = "reset2"></label>
+               </p>
+            </form>
+         </fieldset>
+         <h2> Activity 3 </h2>
+         <fieldset>
+            <legend>Student Information</legend>
+            <form>
+               <p><label for="name"> Name: <input type= "text" name = "Name" id ="name" size ="23"></label></p>
+               <p><label for ="mobile"> Mobile <input type = "text" name = "mobile" id = "mobile" size ="20"></label></p>
+               <p><label for="mail"> Email: <input type= "Email" name = "mail" id ="mail" size ="23"></label></p>
+               <p><label for="colName"> Name of College:   <textarea rows="3" cols="40" id = "colName"></textarea></label></p>
+               <p><label for ="colAd"> College Address:   <textarea rows="3" cols="40" id = "colAd"></textarea></label></p>
+               <label for="year">Year of Graduation:</label>
+               <select id="year" name="year">
+                  <option value="2015">2015</option>
+                  <option value="2016">2016</option>
+                  <option value="2017">2017</option>
+                  <option value="2018">2018</option>
+                  <option value="2019">2019</option>
+                  <option value="2020">2020</option>
+                  <option value="2021">2021</option>
+                  <option value="2022">2022</option>
+                  <option value="2023" selected>2023</option>
+                  <option value="2024">2024</option>
+                  <option value="2025">2025</option>
+               </select>
+               <br><br>
+               <fieldset>
+                  <legend>Mature student</legend>
+                  <input type="radio" id="mature_yes" name="mature" value="yes">
+                  <label for="mature_yes">Yes</label>
+                  <input type="radio" id="mature_no" name="mature" value="no" checked>
+                  <label for="mature_no">No</label>
+               </fieldset>
+               <br><br>
+               <fieldset>
+                  <legend>Do you have a grant?</legend>
+                  <input type="radio" id="grant_yes" name="grant" value="yes">
+                  <label for="grant_yes">Yes</label>
+                  <input type="radio" id="grant_no" name="grant" value="no" checked>
+                  <label for="grant_no">No</label>
+               </fieldset>
+               <br><br>
+               <fieldset>
+                  <legend>Award Type:</legend>
+                  <input type="radio" id="award_cert" name="award" value="certificate">
+                  <label for="award_cert">Certificate</label>
+                  <input type="radio" id="award_dip" name="award" value="diploma">
+                  <label for="award_dip">Diploma</label>
+                  <input type="radio" id="award_deg" name="award" value="degree">
+                  <label for="award_deg">Degree</label>
+                  <input type="radio" id="award_other" name="award" value="other">
+                  <label for="award_other">Other (please specify):</label>
+                  <input type="text" id="award_text" name="award_text">
+               </fieldset>
+               <br><br>
+               <label for="faculty">Faculty:</label>
+               <select id="faculty" name="faculty">
+                  <option value="art">Art & Design</option>
+                  <option value="applied" selected>Applied Science, Engineering & Technology</option>
+                  <option value="business">Business & Humanities</option>
+               </select>
+               <br><br>
+               <fieldset>
+                  <legend>If you would like to receive information about current courses please tick the appropriate boxes</legend>
+                  <label><input type="checkbox" name="department" value="fine_art"> Fine Art</label>
+                  <label><input type="checkbox" name="department" value="design"> Design</label>
+                  <label><input type="checkbox" name="department" value="science"> Science</label>
+                  <label><input type="checkbox" name="department" value="engineering"> Engineering</label>
+                  <label><input type="checkbox" name="department" value="it"> IT</label>
+                  <label><input type="checkbox" name="department" value="business"> Business</label>
+                  <label><input type="checkbox" name="department" value="humanities"> Humanities</label>
+                  <label><input type="checkbox" name="department" value="quantity_surveying"> Quantity Surveying</label>
+               </fieldset>
+               <p><label> <input type = "submit" value ="Submit Query"></label>
+                  <label><input type = "reset" name="reset" id = "reset3"></label>
+               </p>
+            </form>
+         </fieldset>
+      </main>
+      <footer>
+         <p>this was made by shane oconnor
+         <p>
+      </footer>
+   </body>
